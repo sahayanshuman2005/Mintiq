@@ -4,7 +4,8 @@ A Solana token launchpad. Design a token, watch a live 3D preview update as you 
 
 **Live site:** https://mintiq-token-launchpad.vercel.app/
 
-![Mintiq home page](docs/home.png)
+<img width="1280" height="800" alt="mintiq thumbnail" src="https://github.com/user-attachments/assets/238636ca-d1ce-4690-918a-a413ac2c98a3" />
+
 
 > Mintiq runs on **Solana devnet** only. Tokens created here have no real value, which makes it a safe place to experiment.
 
