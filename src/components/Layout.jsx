@@ -176,6 +176,7 @@ export default function Layout() {
               <Logo size={24} /> MINTIQ
             </strong>
             <p>Mint Solana tokens with on-chain metadata. Devnet only — tokens here have no real value.</p>
+            <p>Built with ❤️ by Ansh</p>
           </div>
           {/* <nav>
             {LINKS.map((l) => (
