@@ -117,9 +117,9 @@ function Navbar() {
         {publicKey && (
           <Fragment>
             <span className="balance">{balance === null ? '…' : `${balance.toFixed(3)} SOL`}</span>
-            {/* <button className="btn btn-ghost" onClick={airdrop}>
+            {<button className="btn btn-ghost" onClick={airdrop}>
               + Airdrop
-            </button> */}
+            </button> }
           </Fragment>
         )}
         <WalletMultiButton />
